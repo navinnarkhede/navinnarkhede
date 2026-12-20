@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/navinnarkhede2001/"><img src="https://img.shields.io/badge/LinkedIn-Navin_Narkhede-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:navinnarkhede7780@gmail.com"><img src="https://img.shields.io/badge/Email-navinnarkhede7780-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/navinnarkhede/LeetCode"><img src="https://img.shields.io/badge/DSA-LeetCode_in_Java-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://navin-resume.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-navin--resume.netlify.app-D6A85A?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 ---
@@ -18,7 +19,9 @@
 
 - 💼 **Associate Consultant at Intellect Design Arena**: I work on Java / Spring Boot REST services, SQL on **PostgreSQL and Oracle**, and Angular screens for banking applications (asset-liability management and regulatory reporting).
 - 🔍 Day to day: tracing defects end to end (logs → API → service → database → fix) and writing SQL that behaves the same on both databases.
-- 🎓 **PG-DAC**, C-DAC (SM VITA, Mumbai): Grade A, project work A+ · **Integrated MCA**, KBC North Maharashtra University: CGPA 9.74
+- 🎓 **PG-DAC**, C-DAC (SM VITA, Mumbai): Grade A, project work A+ · **Integrated MCA** (BCA + MCA, 5 years), IMR Jalgaon, KBC North Maharashtra University: CGPA 9.74
+- 🏆 First Rank, Integrated MCA (2023–24) · 2nd Rank, 3rd year · Director’s Appreciation Award 2023–24 (IMR Jalgaon)
+- 🧑‍🏫 Mentor for PG-DAC students at SM VITA (C-DAC): technical guidance and mock interviews for two batches
 - 📢 I post one Java backend topic every weekday on [LinkedIn](https://www.linkedin.com/in/navinnarkhede2001/) (Dec 2026 – Jun 2027).
 - 🔒 Code from my employer is private. The repositories here are my own learning, academic and internship work.
 
@@ -55,7 +58,8 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**FleeMan – Fleet Management System**](https://github.com/navinnarkhede/FLEEMAN) | C-DAC PG-DAC final project (9-member team): vehicle booking, pickup / return, maintenance, fuel, insurance, billing; Admin / Staff / Customer roles with JWT login | Java 17 · Spring Boot 3 · Spring Security · JPA · MySQL · React · .NET |
-| [**Online Shopping App**](https://github.com/navinnarkhede/Shopping_App) | Internship project at Masaheb Infotech: catalogue, cart, orders and payment flow (this repo holds the React front end) | React · JavaScript · Spring Boot APIs |
+| [**Online Shopping App**](https://github.com/navinnarkhede/Shopping_App) | Internship project at Masaheb Infotech: catalogue, basket, email login, Stripe card payments (test mode) and per-user order history | React · Firebase Auth · Firestore · Cloud Functions · Stripe |
+| [**Portfolio site**](https://github.com/navinnarkhede/My-Portfolio) | My resume website: [navin-resume.netlify.app](https://navin-resume.netlify.app/) | React · TypeScript · Vite · Tailwind CSS |
 | [**LeetCode**](https://github.com/navinnarkhede/LeetCode) | My DSA solutions in Java, organised by pattern with time / space complexity | Java |
 
 ---
