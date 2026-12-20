@@ -1,61 +1,70 @@
-<!-- ======================= HEADER ======================= -->
+<h1 align="center">Hi, I'm Navin Narkhede 👋</h1>
 
-<h1 align="center">Hi 👋, I'm Navin Vikas Narkhede</h1>
-
-<h3 align="center">
-  Java Backend Developer • Full-Stack Developer • Spring Boot • Microservices
-</h3>
+<h3 align="center">Java Backend Developer · Spring Boot · REST APIs · PostgreSQL & Oracle SQL</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;REST+API+%7C+Database+Engineering;Full-Stack+Developer;DSA+%7C+LeetCode+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=D6A85A&center=true&vCenter=true&width=640&lines=Building+banking+%26+fintech+software;Java+17+%C2%B7+Spring+Boot+%C2%B7+REST+APIs;SQL+that+runs+on+PostgreSQL+and+Oracle;Learning+in+public%3A+one+Java+topic+every+weekday" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/navinnarkhede">
-    <img src="https://komarev.com/ghpvc/?username=navinnarkhede&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/navinnarkhede?tab=followers">
-    <img src="https://img.shields.io/github/followers/navinnarkhede?style=for-the-badge&logo=github&label=FOLLOWERS" alt="GitHub Followers"/>
-  </a>
+  <a href="https://www.linkedin.com/in/navinnarkhede2001/"><img src="https://img.shields.io/badge/LinkedIn-Navin_Narkhede-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:navinnarkhede7780@gmail.com"><img src="https://img.shields.io/badge/Email-navinnarkhede7780-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/navinnarkhede/LeetCode"><img src="https://img.shields.io/badge/DSA-LeetCode_in_Java-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
 ---
 
-<!-- ======================= ABOUT ======================= -->
+## 👨‍💻 About me
 
-## 👨‍💻 About Me
+- 💼 **Associate Consultant at Intellect Design Arena**: I work on Java / Spring Boot REST services, SQL on **PostgreSQL and Oracle**, and Angular screens for banking applications (asset-liability management and regulatory reporting).
+- 🔍 Day to day: tracing defects end to end (logs → API → service → database → fix) and writing SQL that behaves the same on both databases.
+- 🎓 **PG-DAC**, C-DAC (SM VITA, Mumbai): Grade A, project work A+ · **Integrated MCA**, KBC North Maharashtra University: CGPA 9.74
+- 📢 I post one Java backend topic every weekday on [LinkedIn](https://www.linkedin.com/in/navinnarkhede2001/) (Dec 2026 – Jun 2027).
+- 🔒 Code from my employer is private. The repositories here are my own learning, academic and internship work.
 
-💼 **Product Engineer** at **Intellect Design Arena Ltd.**
+## 🛠️ Tech stack
 
-🎓 **PG-DAC** from **C-DAC, SM VITA, Mumbai**
+**Backend**<br/>
+<img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
 
-🎓 **MCA** from **North Maharashtra University**
+**Databases**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
-💻 Software engineer focused on building **enterprise-grade backend and full-stack applications**.
+**Frontend & tools**<br/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white"/>
 
-🚀 Experienced in **Java, Spring Boot, Microservices, REST APIs, database development, production debugging, and performance optimization**.
+**Currently learning**<br/>
+<img src="https://img.shields.io/badge/Microservices-informational?style=flat-square"/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/System_Design-informational?style=flat-square"/>
 
-🏦 Currently working on **BFSI / banking and regulatory reporting applications**.
+## 📌 Projects
 
-🗄️ Hands-on experience with **PostgreSQL, Oracle, and MySQL**.
+| Project | What it is | Stack |
+|---|---|---|
+| [**FleeMan – Fleet Management System**](https://github.com/navinnarkhede/FLEEMAN) | C-DAC PG-DAC final project (9-member team): vehicle booking, pickup / return, maintenance, fuel, insurance, billing; Admin / Staff / Customer roles with JWT login | Java 17 · Spring Boot 3 · Spring Security · JPA · MySQL · React · .NET |
+| [**Online Shopping App**](https://github.com/navinnarkhede/Shopping_App) | Internship project at Masaheb Infotech: catalogue, cart, orders and payment flow (this repo holds the React front end) | React · JavaScript · Spring Boot APIs |
+| [**LeetCode**](https://github.com/navinnarkhede/LeetCode) | My DSA solutions in Java, organised by pattern with time / space complexity | Java |
 
-🧠 Actively improving **Data Structures & Algorithms** through LeetCode.
+## 📈 GitHub stats
 
-🎯 My current focus is becoming a stronger **Java Backend Engineer** with expertise in **scalable systems, system design, and distributed applications**.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=navinnarkhede&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navinnarkhede&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+</p>
 
 ---
 
-<!-- ======================= CURRENT FOCUS ======================= -->
-
-## 🚀 Current Focus
-
-```text
-☕ Java & Advanced Java
-🌱 Spring Boot & Spring Security
-🏗️ Microservices & REST APIs
-🗄️ PostgreSQL / Oracle / MySQL
-⚡ Performance Optimization
-🐞 Production Debugging
-🧠 Data Structures & Algorithms
-🏛️ System Design
-🌐 Scalable Backend Systems
+<p align="center"><i>Open to Java Backend / Spring Boot Developer roles: Mumbai · Pune · Remote (India)</i></p>
