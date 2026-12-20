@@ -58,13 +58,6 @@
 | [**Online Shopping App**](https://github.com/navinnarkhede/Shopping_App) | Internship project at Masaheb Infotech: catalogue, cart, orders and payment flow (this repo holds the React front end) | React · JavaScript · Spring Boot APIs |
 | [**LeetCode**](https://github.com/navinnarkhede/LeetCode) | My DSA solutions in Java, organised by pattern with time / space complexity | Java |
 
-## 📈 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=navinnarkhede&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navinnarkhede&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
-</p>
-
 ---
 
 <p align="center"><i>Open to Java Backend / Spring Boot Developer roles: Mumbai · Pune · Remote (India)</i></p>
